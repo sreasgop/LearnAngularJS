@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>ngRepeat</title>
+    <script src="../Source/angular.js">2</script>
+    <style>
+        ul{
+            list-style: none;
+            display: flex;;
+            align-items: center;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div ng-app="" ng-init="arr=['Soutrika','Sreas','Sanjib','Sagar', 'Aman','Neeraj']">
+        <ul>
+            <li ng-repeat="name in arr">{{name}}</li>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filters</title>
+    <script src="../Source/angular.js"></script>
+    <style>
+        ul{
+            list-style: decimal-leading-zero·;
+        }
+    </style>
+</head>
+<body>
+    <div ng-app="" ng-init="customers=[{name: 'John Smith', city: 'Phoenix'}, 
+                                       {name: 'John Doe', city: 'San Francisco'}, 
+                                       {name: 'John Doe', city: 'New York'},
+                                       {name: 'Soutrika Das', city: 'Kolkata'},
+                                       {name: 'Chandra Sreas Gop', city: 'Kolkata'},
+                                       {name: 'Sanjib Kumar Sah', city: 'Kolkata'},
+                                       {name: 'Swati Dubey', city: 'Howrah'},
+                                       ]">
+        Name:
+        <br>
+        <input type="text" ng-model="name" placeholder="Search">
+        <br>
+        <ul>
+            <li ng-repeat="cust in customers | filter:name | orderBy:name">{{cust.name + ' - ' + cust.city}}</li>
+        </ul>
+    </div>
+</body>
+</html>
